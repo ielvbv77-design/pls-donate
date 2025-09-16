@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta property="og:title" content="PLS DONATE">
+  <meta property="og:description" content="PLS DONATE is a game where you can claim booths and make them say anything you want! You can donate or earn Robux by having clothes or game passes for sale! Your items will automatically appear at your booth!">
+  <meta property="og:image" content="https://i.ibb.co/pRW1dvg/pls-donate.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://seu-site.com/pls-donate">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PLS DONATE">
+  <meta name="twitter:description" content="PLS DONATE is a game where you can claim booths and make them say anything you want! You can donate or earn Robux by having clothes or game passes for sale! Your items will automatically appear at your booth!">
+  <meta name="twitter:image" content="https://i.ibb.co/pRW1dvg/pls-donate.png">
+  <title>PLS DONATE</title>
+</head>
+<body>
+  <h1>PLS DONATE</h1>
+  <p>
+    PLS DONATE is a game where you can claim booths and make them say anything you want! 
+    You can donate or earn Robux by having clothes or game passes for sale! 
+    Your items will automatically appear at your booth!
+  </p>
+  <img src="https://i.ibb.co/pRW1dvg/pls-donate.png" alt="PLS DONATE">
+</body>
+</html>
